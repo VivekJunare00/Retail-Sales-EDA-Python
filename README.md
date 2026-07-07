@@ -46,31 +46,31 @@ The objective is to discover sales trends, customer behavior, payment preference
 
 ### Monthly Revenue
 
-![Monthly Revenue](images/monthly_revenue.png)
+![Monthly Revenue](Images/monthly_revenue.png)
 
 ---
 
 ### Payment Methods
 
-![Payments](images/payment_methods.png)
+![Payments](Images/payment_methods.png)
 
 ---
 
 ### Review Scores
 
-![Reviews](images/review_scores.png)
+![Reviews](Images/review_scores.png)
 
 ---
 
 ### Order Status
 
-![Status](images/order_status.png)
+![Status](Images/order_status.png)
 
 ---
 
 ### Customer States
 
-![States](images/customer_states.png)
+![States](Images/customer_states.png)
 
 ---
 
